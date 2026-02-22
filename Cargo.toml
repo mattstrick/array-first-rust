@@ -1,0 +1,12 @@
+[package]
+name = "array-first"
+version = "1.0.0"
+edition = "2021"
+authors = ["Matt Strick"]
+description = "Get the first element or first n elements of a slice."
+license = "MIT"
+repository = "https://github.com/mattstrick/array-first-rust"
+
+[dependencies]
+
+[dev-dependencies]
